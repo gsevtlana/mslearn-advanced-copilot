@@ -13,6 +13,7 @@ app = FastAPI()
 app.mount("/.well-known", StaticFiles(directory=wellknown_path), name="static")
 
 
+
 # load historical json data and serialize it:
 with open(historical_data, "r") as f:
     data = json.load(f)
@@ -34,6 +35,11 @@ def countries():
 @app.get('/countries/{country}/{city}/{month}')
 def monthly_average(country: str, city: str, month: str):
     return data[country][city][month]
+
+
+@app.get('/countries/{country}/cities')
+def cities(country: str):
+    return list(data[country].keys())
 
 # Generate the OpenAPI schema:
 openapi_schema = app.openapi()

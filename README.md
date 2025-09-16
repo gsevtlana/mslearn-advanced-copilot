@@ -1,3 +1,44 @@
+# Getting Started
+
+    To run this project, follow these steps:
+
+    1. **Clone the repository**  
+        ```bash
+        git clone <repository-url>
+        cd <project-directory>
+        ```
+
+    2. **Install dependencies**  
+        Make sure you have [Node.js](https://nodejs.org/) installed. Then run:
+        ```bash
+        npm install
+        ```
+
+    3. **Configure environment variables**  
+        Copy `.env.example` to `.env` and update the values as needed.
+
+    4. **Run the development server**  
+        ```bash
+        npm start
+        ```
+        The application will be available at `http://localhost:3000`.
+
+    5. **Build for production**  
+        ```bash
+        npm run build
+        ```
+
+    6. **Run tests**  
+        ```bash
+        npm test
+        ```
+
+    ## Additional Notes
+
+    - Refer to the [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on contributing.
+    - For troubleshooting, see the [FAQ](FAQ.md) section.
+
+    ---
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
 
 # Apply advanced GitHub Copilot techniques
@@ -30,7 +71,7 @@ This prompt should give you something similar like this:
 @app.get('/countries/{country}')
 def cities(country: str):
     return list(data[country].keys())
-
+    
 ```
 Note: Try your new route and refine your prompt until the result is as desired.
 
